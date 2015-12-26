@@ -1,3 +1,4 @@
 Welcome to the KineticsTool wiki!
 
-List of pages goes here.
+Here is the list of info you can find it. This list will be expanded as the features are added and documented.
+* [About Attack Vector Kinetics Tool](https://github.com/Shiolle/KineticsTool/wiki/About-Attack-Vector-Kinetics-Tool)
