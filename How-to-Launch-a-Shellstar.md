@@ -1,0 +1,1 @@
+There are two different windows used to launch a shellstar.
