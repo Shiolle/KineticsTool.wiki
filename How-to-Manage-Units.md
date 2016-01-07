@@ -7,7 +7,7 @@ Launching kinetics in Attack Vector: Tactical requires certain initial informati
 It was decided that the best way to provide this information is to create the list of units similar to the one you can see in AVID assistant by AdAstra Games. It can also be saved and loaded, along with shellstar information.
 
 Units management is done on the main window of Attack Vector Kinetics Tool which you can see below.
-
+![Main Window](http://i.imgur.com/kGQ4kSu.png)
 #1. Time track
 You can advance or backtrack turn and segment number using this box. This will be used as a segment of launch when user tries to launch kinetics.
 
@@ -16,11 +16,15 @@ This tool does not track turns in game. This way it's easy to experiment with th
 #2. Add new unit
 When you click this button a small window appears:
 
+![New Unit Window](http://i.imgur.com/YAGcMe0.png)
+
 You can enter unit name and its position on the map. Positions have the following format:
 
 `<cx> <cy>:<altitude>`
 
 Cx and cy are the coordinates you see on the maps from AdAstra Games.
+
+![Hex coordinates](http://i.imgur.com/DxTm4Ud.png)
 
 A white space between them is needed because each coordinates is not limited to a double digit value. Likewise, any coordinate can be negative.
 
@@ -37,6 +41,8 @@ Loads a previously saved list of units.
 
 #6. Unit list
 Each unit in the list is represented by a small plaque shown separately below.
+
+![Unit Plate](http://i.imgur.com/9yhdjlv.png)
 
 It contains, along with name and position, a few controls. The two buttons to the left (d and e on the image above) allow user to select the unit in one of the selection slots to the right of the unit list. The two selection slots are functionally identical.
 
