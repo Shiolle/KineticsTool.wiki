@@ -70,5 +70,9 @@ If it takes more than 18 impulses for the seekers to reach the target, this area
 # Shellstar List
 Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed...
 
+![Shellstar List](http://i.imgur.com/IEzz5TF.png)
 
+This window looks like the previous one, but instead of launch windows selection there is a navigation control.
+
+It allows to switch between the shellstars attached to a unit, and delete them. Removing shellstar is permanent.
 
