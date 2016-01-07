@@ -17,6 +17,7 @@ This tool does not track turns in game. This way it's easy to experiment with th
 When you click this button a small window appears:
 
 You can enter unit name and its position on the map. Positions have the following format:
+
 `<cx> <cy>:<altitude>`
 
 Cx and cy are the coordinates you see on the maps from AdAstra Games.
@@ -37,9 +38,21 @@ Loads a previously saved list of units.
 #6. Unit list
 Each unit in the list is represented by a small plaque shown separately below.
 
-It contains, along with name and position, a few controls. The two buttons to the left (d and e on the image above) allow user to select the unit in one of the selection slots to the right of the unit list.
+It contains, along with name and position, a few controls. The two buttons to the left (d and e on the image above) allow user to select the unit in one of the selection slots to the right of the unit list. The two selection slots are functionally identical.
 
 The left-most button (c) allows to quickly view attached shellstars of any unit. If a unit does not have attached shellstars, it will be disabled. This button has the same functionality as View Shellstars button to the right (marked #10 on the illustration at top).
+
+#7. Movement control
+This block controls selected unit position.  You can move the unit one hex at a time by pressing a button for the direction of movement or enter the coordinate in the same way it is done in the new unit window.
+
+#8. Velocity control
+This block allows you to manipulate selected unit's velocity. It has eight boxes for eight velocity vectors. These vectors are not consolidated.
+
+#9. View Shellstars button
+Pressing this button brings up attached shellstars list. It is identical to the button on unit plate, except that it also shows the number of attached shellstars.
+
+#10. Launch Seekers button
+Pressing this button brings up firing solution window. The unit in the slot where this button is pressed will be the launching unit; the unit in the other slot will become the target. If this button is pressed in the upper selection slot, the upper unit becomes the launching unit, and the unit in the lower slot becomes the target; if this button is pressed in the lower slot, the lower unit is the launching unit, and the upper unit is the target. This button is disabled unless both selection slots are filled.
 
 #11. Information about the tool and legal notice
 The logo in the upper left corner of the main window is clickable. Clicking on it will display info about license and legal notice.
