@@ -68,7 +68,7 @@ Impulse track shows per-segment range information relative to the target. It sho
 If it takes more than 18 impulses for the seekers to reach the target, this area will show how many additional impulses didn't fit into the impulse track. Hover the mouse pointer over it to get more details on these impulses.
 
 # Shellstar List
-Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed...
+Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed by either pressing [View Shellstars button](https://github.com/Shiolle/KineticsTool/wiki/How-to-Manage-Units#9-view-shellstars-button) on a selected unit or a [similar button](https://github.com/Shiolle/KineticsTool/wiki/How-to-Manage-Units#6-unit-list) on a unit plate.
 
 ![Shellstar List](http://i.imgur.com/IEzz5TF.png)
 
@@ -77,4 +77,3 @@ This window looks like the previous one, but instead of launch windows selection
 ![Shellstar List Navigation](http://i.imgur.com/4S46eJq.png)
 
 It allows to switch between the shellstars attached to a unit, and delete them. Removing shellstar is permanent.
-
