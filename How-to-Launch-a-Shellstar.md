@@ -9,7 +9,23 @@ It was designed to look like the Launch Board on the back of AV:T Ship Control C
 This section lists launching unit name, target name and launch segment.
 
 ##2. Weapon selection
-This 
+This section allows you to select what exactly is being launched. First, select either coilgun or missile through the radio button, and then select either coilgun type or missile burn duration.
+
+##3. Targeting Avid
+In the lower right corner of the Launch Board window is Targeting AVID. It looks the same as on the back of the SCC. It shows launching ship and target velocity vectors, target and crossing vectors. It will also show launch windows once targeting solution is calculated.
+
+This control is static; you can't change anything. If you want to [move](https://github.com/Shiolle/KineticsTool/wiki/How-to-Manage-Units#7-movement-control) one of the units or [change their velocity](https://github.com/Shiolle/KineticsTool/wiki/How-to-Manage-Units#8-velocity-control), you can do so on the main window, and then press Update Vectors button on the targeting AVID to refresh it.
+
+##4. Course offset
+Course offset, right above the Targeting AVID, is calculated automatically, however if you do not agree with the calculated result or want to experiment, you can change it with this control. Once this is done, press Claculate button to see the rest of the targeting solution.
+
+If the selected launch configuration does not produce a viable targeting solution, the message stating it will appear to the right.
+
+##5, 6, 7, 8 Shot Geometry Table, Rate of Close Worksheet, Missile Burn Worksheet, Missile Position Adjustment Table
+These are static controls that show all the information normally filled on the Launch Board on the back of the SCC, including used row and column on SGT and MPAT. You can only adjust this information by recalculating targeting solution with different initial data.
+
+#9 View Shellstar button
+Once there is a viable targeting solution this button becomes active. Pressing it will bring up the next window.
 
 # Shellstar Details
 This window shows information that appears on shellstar card. It also allows to select launch window, if there are several possible windows and thus determine evasion directions. Kinetics tools does not manage seekers payload, so the zones for shells/warheads in the center are empty.
