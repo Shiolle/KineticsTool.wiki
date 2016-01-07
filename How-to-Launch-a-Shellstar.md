@@ -74,5 +74,7 @@ Once a shellstar is attached to its target, it is added to the list of incoming 
 
 This window looks like the previous one, but instead of launch windows selection there is a navigation control.
 
+![Shellstar List Navigation](http://i.imgur.com/4S46eJq.png)
+
 It allows to switch between the shellstars attached to a unit, and delete them. Removing shellstar is permanent.
 
