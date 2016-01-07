@@ -24,11 +24,24 @@ If the selected launch configuration does not produce a viable targeting solutio
 ##5, 6, 7, 8 Shot Geometry Table, Rate of Close Worksheet, Missile Burn Worksheet, Missile Position Adjustment Table
 These are static controls that show all the information normally filled on the Launch Board on the back of the SCC, including used row and column on SGT and MPAT. You can only adjust this information by recalculating targeting solution with different initial data.
 
-#9 View Shellstar button
+##9. View Shellstar button
 Once there is a viable targeting solution this button becomes active. Pressing it will bring up the next window.
 
 # Shellstar Details
 This window shows information that appears on shellstar card. It also allows to select launch window, if there are several possible windows and thus determine evasion directions. Kinetics tools does not manage seekers payload, so the zones for shells/warheads in the center are empty.
+
+##1. Tag
+This text should allow to distinguish more easily between different shellstars attached to the same target. It might be a good idea to mention shellstar contents here, but you can write anything or leave automatically generated text in place.
+
+##2. Launch window
+This control shows current launch window. In some cases, there may be more than one valid launch window as described on page 108 of the rulebook. In this case this control will e active and you will be able to select one of the possible launch windows from a dropdown. Doing so will update evasion information below.
+
+**Note:** When seekers are launched 
+
+##3. Select Custom launch window button
+If you do not agree with automatically calculated launch windows or want to experiment, you can click this button to select any window as launch window. You will see a window similar to the one for selecting reference direction, but this time 
+
+**Note:** Selecting a custom window will remove all previously calculated windows. To reverse this operation you need to reopen this window from [the Launch Board](https://github.com/Shiolle/KineticsTool/wiki/How-to-Launch-a-Shellstar).
 
 # Shellstar List
 Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed...
