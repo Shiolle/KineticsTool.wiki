@@ -21,5 +21,25 @@ You can enter unit name and its position on the map. Positions have the followin
 
 Cx and cy are the coordinates you see on the maps from AdAstra Games.
 
+A white space between them is needed because each coordinates is not limited to a double digit value. Likewise, any coordinate can be negative.
+
+#3. Delete unit
+Removes a selected unit from the list along with all its attached shellstars.
+
+#4. Save unit list
+Saves all units in the list and their attached shellstars attached to them. A standard save file dialog will allow user to select the name of the save file. Default extension is .srp.
+
+Save files are plain XML. This is intentional to allow user view them and edit if necessary.
+
+#5. Load unit list
+Loads a previously saved list of units.
+
+#6. Unit list
+Each unit in the list is represented by a small plaque shown separately below.
+
+It contains, along with name and position, a few controls. The two buttons to the left (d and e on the image above) allow user to select the unit in one of the selection slots to the right of the unit list.
+
+The left-most button (c) allows to quickly view attached shellstars of any unit. If a unit does not have attached shellstars, it will be disabled. This button has the same functionality as View Shellstars button to the right (marked #10 on the illustration at top).
+
 #11. Information about the tool and legal notice
 The logo in the upper left corner of the main window is clickable. Clicking on it will display info about license and legal notice.
