@@ -3,6 +3,8 @@ There are two different windows used to launch a shellstar. Launch Board, and Sh
 #Launch Board Window
 This is the window you see immediately after you press [Launch Seekers](https://github.com/Shiolle/KineticsTool/wiki/How-to-Manage-Units#10-launch-seekers-button) button on the main window.
 
+![Launch Board](http://i.imgur.com/2UVvgXR.png)
+
 It was designed to look like the Launch Board on the back of AV:T Ship Control Card. It contains basic information about launching unit, target, segment of launch, weapon selection control, targeting AVID, shot geometry table, RoC worksheet, missile burn worksheet and MPAT. 
 
 ##1. Basic Information
@@ -30,6 +32,8 @@ Once there is a viable targeting solution this button becomes active. Pressing i
 # Shellstar Details
 This window shows information that appears on shellstar card. It also allows to select launch window, if there are several possible windows and thus determine evasion directions. Kinetics tools does not manage seekers payload, so the zones for shells/warheads in the center are empty.
 
+![Shellstar Details](http://i.imgur.com/eKBQ6FI.png)
+
 ##1. Tag
 This text should allow to distinguish more easily between different shellstars attached to the same target. It might be a good idea to mention shellstar contents here, but you can write anything or leave automatically generated text in place.
 
@@ -39,9 +43,21 @@ This control shows current launch window. In some cases, there may be more than 
 **Note:** When seekers are launched 
 
 ##3. Select Custom launch window button
-If you do not agree with automatically calculated launch windows or want to experiment, you can click this button to select any window as launch window. You will see a window similar to the one for selecting reference direction, but this time 
+If you do not agree with automatically calculated launch windows or want to experiment, you can click this button to select any window as launch window. You will see a window similar to the one for selecting reference direction, but this time ring selection will be available.
 
 **Note:** Selecting a custom window will remove all previously calculated windows. To reverse this operation you need to reopen this window from [the Launch Board](https://github.com/Shiolle/KineticsTool/wiki/How-to-Launch-a-Shellstar).
+
+##4. Other information
+This section displays target name, rate of closure and kinetic impactors damage, calculated based on RoC. Not editable.
+
+##5. Evasion information
+This area shows impact window and evasion directions based on the selected launch window.
+
+##6. Impulse track
+Impulse track shows per-segment range information relative to the target. It should look exactly like on shellstar card.
+
+##7. Overspill area
+If it takes more than 18 impulses for the seekers to reach the target, this area will show how many additional impulses didn't fit into the impulse track. Hover the mouse pointer over it to get more details on these impulses.
 
 # Shellstar List
 Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed...
