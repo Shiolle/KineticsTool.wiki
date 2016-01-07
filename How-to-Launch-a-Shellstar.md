@@ -40,7 +40,15 @@ This text should allow to distinguish more easily between different shellstars a
 ##2. Launch window
 This control shows current launch window. In some cases, there may be more than one valid launch window as described on page 108 of the rulebook. In this case this control will e active and you will be able to select one of the possible launch windows from a dropdown. Doing so will update evasion information below.
 
-**Note:** When seekers are launched 
+**Note:** When seekers are launched directly upwards or downwards relative to the map (i.e. launch window is in magenta ring), all evasion directions lie in ember ring. In this case, according to F1.253, Up evasion direction is in the direction of target's top or nose. Since this tool does not handle orientation, you have to select this direction manually. As soon as either +++ or --- launch window is selected (which may happen as soon as Shellstar Details window opens), you will be present with the following dialog.
+
+![Select Reference Direction window](http://i.imgur.com/ZwCmjt2.png)
+
+Should you close the dialog without selecting a direction or want to change the selection later, you can press Set Reference Direction button next to launch window. This button is only visible if +++ or --- selected as launch window.
+
+![Set reference direction button](http://i.imgur.com/Asdh8gI.png)
+
+Unless reference direction is selected, it won't be possible to attach the shellstar to its target.
 
 ##3. Select Custom launch window button
 If you do not agree with automatically calculated launch windows or want to experiment, you can click this button to select any window as launch window. You will see a window similar to the one for selecting reference direction, but this time ring selection will be available.
@@ -61,7 +69,6 @@ If it takes more than 18 impulses for the seekers to reach the target, this area
 
 # Shellstar List
 Once a shellstar is attached to its target, it is added to the list of incoming shellstars for that target. This list can be viewed...
-
 
 
 
